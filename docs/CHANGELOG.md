@@ -2,6 +2,10 @@
 
 All notable changes to OCCTSwiftMesh.
 
+## Unreleased
+
+OCCTSwift moves from `4.0.0` to `4.0.1` ([OCCTSwift#3577](https://github.com/SecondMouseAU/OCCTSwift/issues/3577)). The kernel downloads of earlier OCCTSwift releases carried the build machine's path and were deleted, so a lockfile on one of them no longer resolves. No source change here: 4.0.1 has the same sources as 4.0.0 and a rebuilt kernel.
+
 ## v1.7.6 (2026-11-28): repin OCCTSwift 4.0.0
 
 **Stable release of the v1.7.6 line.** Its pre-releases, `v1.7.6-beta.1` to `v1.7.6-beta.4` (entries below), were pinned exactly to OCCTSwift 4.0.0-beta.N and had to be named to be taken; this is the stable tag, taken with `from: "1.7.6"`. It requires OCCTSwift 4.0.0 or later. The 1.7.5 line stays on OCCTSwift 3.
