@@ -71,7 +71,7 @@ swift test                 # Run all tests
 swift test --filter "..."  # Run a specific suite
 ```
 
-The package depends on OCCTSwift via SPM (currently `from: "4.0.0"`). First build pulls OCCTSwift's xcframework; subsequent builds are incremental.
+The package depends on OCCTSwift via SPM (currently `from: "4.0.1"`: the kernel downloads of earlier releases were deleted, SecondMouseAU/OCCTSwift#3577). First build pulls OCCTSwift's xcframework; subsequent builds are incremental.
 
 ### Bumping the OCCTSwift dependency
 
