@@ -18,7 +18,7 @@ Your App
 
 ## Mission
 
-Provide a single canonical implementation of mesh-domain algorithms that all OCCTSwift consumers (OCCTSwiftScripts, OCCTMCP, OCCTDesignLoop, UnfoldEngine, app code) can depend on. Avoid the failure mode of every consumer reimplementing OCCTSwift `Mesh` ↔ low-level-vertex-array marshalling locally.
+Provide a single canonical implementation of mesh-domain algorithms that all OCCTSwift consumers (OCCTSwiftScripts, OCCTMCP, UnfoldEngine, a private repository, app code) can depend on. Avoid the failure mode of every consumer reimplementing OCCTSwift `Mesh` ↔ low-level-vertex-array marshalling locally.
 
 ## Knowledge Management
 
